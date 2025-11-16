@@ -1,0 +1,38 @@
+# Python cache and build
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyi
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+.vscode/
+# Node dependencies and build
+node_modules/
+package-lock.json
+yarn.lock
+frontend/build/
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+pip-log.txt
+
+# Cache and coverage
+.pytest_cache/
+.coverage
+.eslintcache
+.cache/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
